@@ -1,0 +1,29 @@
+### env
+Python 3.11.18
+
+### import xgrammar
+xgrammar import OK -> /opt/homebrew/Cellar/omlx/0.8.6rc1/libexec/lib/python3.11/site-packages/xgrammar/__init__.py
+exit=0
+
+### version via importlib.metadata
+xgrammar 0.2.9
+apache-tvm-ffi 0.1.11
+torch 2.15.0
+
+### __version__ attr?
+False <absent>
+
+### native binding smoke: compile a JSON-schema grammar
+TokenizerInfo.from_huggingface: True
+grammar built, serialized len: 1422
+exit=0
+
+### opt-out path (2026-12-08T16:29:42+08:00)
+xgrammar absent: True
+exit=0
+torch absent: True
+tvm_ffi absent: True
+omlx 0.8.6rc1
+0.8.6rc1
+### extras check: grammar not in installed
+['apache-tvm-ffi==0.1.11; extra == "grammar"', 'torch==2.15.0; extra == "transformers"', 'xgrammar==0.2.9; extra == "grammar"']

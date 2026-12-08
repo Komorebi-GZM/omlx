@@ -1,0 +1,17 @@
+== brew list versions (relevant) ==
+libgit2 1.9.7_3
+llhttp 9.5.0
+llvm 23.1.7_1
+omlx 0.8.6rc1
+openssl@3 3.6.3 3.5.10
+openssl@4 4.1.1 4.1.0
+pkgconf 3.0.11
+python@3.11 3.11.18
+rust 1.100.1
+z3 5.5.0
+
+== omlx keg ==
+1.8G	/opt/homebrew/Cellar/omlx/0.8.6rc1
+
+== openssl@3 opt ==
+../Cellar/openssl@3/3.6.3
